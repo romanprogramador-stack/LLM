@@ -1,1 +1,4 @@
 print("hola que tal")
+
+
+hola = ["hola", 1 , "tonto"]
